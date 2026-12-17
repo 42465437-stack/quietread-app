@@ -4,8 +4,8 @@
   "description": "面向经典长篇文学的沉浸式阅读应用，支持防剧透人物回顾、划词笔记、多书书架、阅读数据可视化与昼夜排版调节。",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#F7F8FA",
-  "theme_color": "#3B5BDB",
+  "background_color": "#101116",
+  "theme_color": "#000000",
   "orientation": "portrait-primary",
   "icons": [
     {

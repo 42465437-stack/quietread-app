@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QuietRead 静读 · Screen Map</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #101116; color: #f7f7f7; font-family: 'Inter', -apple-system, 'PingFang SC', sans-serif; padding: 52px 32px 80px; }
+    .wrap { max-width: 1240px; margin: 0 auto; }
+    .back-row { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; }
+    .back { font-size: 13px; color: #a7acc1; text-decoration: none; }
+    .back:hover { color: #7aa2f7; }
+    h1 { font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; font-size: 32px; font-weight: 800; }
+    h1 span { color: #a7acc1; font-weight: 700; margin-left: 8px; }
+    .sub { color: #a7acc1; font-size: 14.5px; margin: 12px 0 8px; line-height: 1.65; }
+    .meta { color: #6b6f8c; font-size: 13px; margin-bottom: 40px; }
+    h2 { font-size: 14px; font-weight: 600; color: #7aa2f7; letter-spacing: 1px; margin: 38px 0 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); gap: 20px; }
+    .shot { display: block; background: #1e2028; border-radius: 18px; padding: 14px 14px 12px; transition: transform .15s, background .15s; text-decoration: none; color: inherit; }
+    .shot:hover { transform: translateY(-3px); background: #282a36; }
+    .ph { display: block; position: relative; width: 100%; aspect-ratio: 375 / 812; border-radius: 12px; overflow: hidden; background: #000; }
+    .ph iframe { position: absolute; top: 0; left: 0; width: 375px; height: 812px; transform-origin: 0 0; border: 0; pointer-events: none; }
+    .shot .t { font-size: 13px; font-weight: 600; margin-top: 12px; }
+    .shot .d { font-size: 11px; color: #a7acc1; margin-top: 3px; }
+  </style>
+  <script>
+    function scaleFrames() {
+      document.querySelectorAll('.ph').forEach((ph) => {
+        const s = ph.clientWidth / 375;
+        const iframe = ph.querySelector('iframe');
+        if (iframe) iframe.style.transform = `scale(${s})`;
+      });
+    }
+    addEventListener('load', scaleFrames);
+    addEventListener('resize', scaleFrames);
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="back-row">
+      <a class="back" href="./index.html">← 返回实机应用首页</a>
+      <a class="back" style="color:#7aa2f7;font-weight:500" href="https://www.figma.com/design/e9tu5K5k3AFf6euwk3VFCc" target="_blank" rel="noreferrer">打开 Figma 原文件 →</a>
+      <a class="back" href="https://github.com/42465437-stack/quietread-app" target="_blank" rel="noreferrer">GitHub 仓库</a>
+    </div>
+
+    <h1>QuietRead<span>静读 · Screen Map</span></h1>
+    <p class="sub">经典长篇文学防剧透沉浸阅读器 — 10 位人物防剧透档案 · 划词笔记 · 五大阅读器工具栏 · 阅读数据可视化。<br />设计制作 FAN · 375 × 812 移动端交互原型与 PWA 在线应用。</p>
+    <div class="meta">点击任意屏幕卡片即可以真实比例全屏交互运行，或使用底部标签栏在页面间自由跳转。</div>
+
+    <h2>HOME · BOOKSHELF</h2>
+    <div class="grid">
+      <a class="shot" href="./index.html?view=home"><span class="ph"><iframe src="./index.html?view=home" loading="lazy" tabindex="-1"></iframe></span><div class="t">HM-01 Home</div><div class="d">阅读进度环 · 每日摘录</div></a>
+      <a class="shot" href="./index.html?view=home&skeleton=hold"><span class="ph"><iframe src="./index.html?view=home&skeleton=hold" loading="lazy" tabindex="-1"></iframe></span><div class="t">HM-02 Skeleton UI</div><div class="d">加载骨架屏态预览</div></a>
+      <a class="shot" href="./index.html?view=shelf"><span class="ph"><iframe src="./index.html?view=shelf" loading="lazy" tabindex="-1"></iframe></span><div class="t">SH-01 All Books</div><div class="d">8 本名著书架与筛选</div></a>
+    </div>
+
+    <h2>READER · ANTI-SPOILER</h2>
+    <div class="grid">
+      <a class="shot" href="./index.html?view=reader"><span class="ph"><iframe src="./index.html?view=reader" loading="lazy" tabindex="-1"></iframe></span><div class="t">RD-01 Reading View</div><div class="d">滚动正文 · 人名高亮</div></a>
+      <a class="shot" href="./index.html?view=reader&char=alexei"><span class="ph"><iframe src="./index.html?view=reader&char=alexei" loading="lazy" tabindex="-1"></iframe></span><div class="t">RD-02 Character Card</div><div class="d">防剧透人物档案弹窗</div></a>
+      <a class="shot" href="./index.html?view=reader&tool=toc"><span class="ph"><iframe src="./index.html?view=reader&tool=toc" loading="lazy" tabindex="-1"></iframe></span><div class="t">RD-03 Contents</div><div class="d">目录正倒序与直跳</div></a>
+      <a class="shot" href="./index.html?view=reader&tool=comments"><span class="ph"><iframe src="./index.html?view=reader&tool=comments" loading="lazy" tabindex="-1"></iframe></span><div class="t">RD-04 Comments</div><div class="d">书评点赞 · 防剧透筛选</div></a>
+    </div>
+
+    <h2>CONTROLS · INSIGHTS</h2>
+    <div class="grid">
+      <a class="shot" href="./index.html?view=reader&tool=brightness"><span class="ph"><iframe src="./index.html?view=reader&tool=brightness" loading="lazy" tabindex="-1"></iframe></span><div class="t">RD-05 Theme & Brightness</div><div class="d">四色阅读主题 · 亮度滑轨</div></a>
+      <a class="shot" href="./index.html?view=reader&tool=font"><span class="ph"><iframe src="./index.html?view=reader&tool=font" loading="lazy" tabindex="-1"></iframe></span><div class="t">RD-06 Typography</div><div class="d">字号 · 行距 · 字体排版</div></a>
+      <a class="shot" href="./index.html?view=bookmarks"><span class="ph"><iframe src="./index.html?view=bookmarks" loading="lazy" tabindex="-1"></iframe></span><div class="t">BM-01 Bookmarks</div><div class="d">书签笔记 · 排序与批删</div></a>
+      <a class="shot" href="./index.html?view=profile"><span class="ph"><iframe src="./index.html?view=profile" loading="lazy" tabindex="-1"></iframe></span><div class="t">MY-01 Profile</div><div class="d">本周时长 · 热力图 · 波形</div></a>
+    </div>
+  </div>
+</body>
+</html>
