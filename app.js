@@ -1267,7 +1267,7 @@
         type: 'bookmark',
         chapterId: ch.id,
         chapterTitle: ch.shortTitle || ch.title,
-        pageLabel: ch.pages.split('–')[0] || '第 1 页',
+        pageLabel: ((ch.pages || '').split('–')[0].replace(/页/g, '').trim() || '第 1') + ' 页',
         timeLabel: '刚刚',
         excerpt,
         note: '',
@@ -1390,6 +1390,7 @@
         replies: [],
         spoiler: false
       });
+      state.commentSort = 'new';
       saveState();
       renderOverlays();
       showToast('书评发布成功');
