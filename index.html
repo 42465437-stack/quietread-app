@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#3B5BDB" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="QuietRead" />
+  <title>QuietRead 静读 · 经典文学沉浸阅读器</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="desktop-backdrop">
+    <aside class="desktop-aside" aria-hidden="true">
+      <div class="aside-badge">DIGITAL CONCEPT DESIGN · LIVE APP</div>
+      <h1>QuietRead<span>静读</span></h1>
+      <p>经典长篇文学防剧透沉浸阅读器，可直接在手机或浏览器中完整交互体验。</p>
+      <ul class="aside-tips">
+        <li><b>正文人物名</b>：点击任意蓝色下划线人名直达防剧透人物名片</li>
+        <li><b>划词 / 笔记</b>：点击正文普通句子呼出操作条，支持划线与写笔记</li>
+        <li><b>五大工具栏</b>：目录正倒序、书评点赞发布、自由进度/亮度滑轨、字号排版持久化</li>
+        <li><b>书架与可视化</b>：8 本名著实时筛选、批量管理、本周时长/月度热力图/24h 波形</li>
+      </ul>
+      <button id="resetDemoBtn" class="aside-reset-btn" type="button">重置演示数据</button>
+    </aside>
+
+    <main id="appShell" class="phone-shell" role="application" aria-label="QuietRead 静读应用">
+      <div id="brightnessFilter" class="brightness-filter">
+        <!-- Dynamic views rendered by app.js -->
+        <div id="viewContainer" class="view-container"></div>
+
+        <!-- Overlay sheets / modals / popovers -->
+        <div id="overlayRoot" class="overlay-root" aria-hidden="true"></div>
+
+        <!-- Toast feedback -->
+        <div id="toastRoot" class="toast-root" role="status" aria-live="polite"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

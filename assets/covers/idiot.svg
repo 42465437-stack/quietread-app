@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 400" width="280" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A141E"/>
+      <stop offset="100%" stop-color="#6B2232"/>
+    </linearGradient>
+  </defs>
+  <rect width="280" height="400" rx="12" fill="url(#bg)"/>
+  <rect x="14" y="14" width="252" height="372" rx="8" fill="none" stroke="#E5B45B" stroke-opacity="0.32" stroke-width="1"/>
+  <rect x="0" y="0" width="12" height="400" fill="#000000" fill-opacity="0.16"/>
+  <text x="144" y="54" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#E5B45B">THE IDIOT</text>
+  <text x="144" y="92" text-anchor="middle" font-family="serif" font-size="24" font-weight="700" fill="#F8FAFC">白痴</text>
+  <polygon points="140,126 196,190 140,254 84,190" fill="#E5B45B" fill-opacity="0.18" stroke="#E5B45B" stroke-width="2"/><circle cx="140" cy="190" r="16" fill="#E5B45B" opacity="0.8"/>
+  <line x1="88" y1="318" x2="200" y2="318" stroke="#E5B45B" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="144" y="348" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="500" fill="#CBD5E1">陀思妥耶夫斯基</text>
+</svg>

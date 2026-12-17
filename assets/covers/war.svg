@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 400" width="280" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#232F25"/>
+      <stop offset="100%" stop-color="#3E5241"/>
+    </linearGradient>
+  </defs>
+  <rect width="280" height="400" rx="12" fill="url(#bg)"/>
+  <rect x="14" y="14" width="252" height="372" rx="8" fill="none" stroke="#D4B26A" stroke-opacity="0.32" stroke-width="1"/>
+  <rect x="0" y="0" width="12" height="400" fill="#000000" fill-opacity="0.16"/>
+  <text x="144" y="54" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#D4B26A">WAR AND PEACE</text>
+  <text x="144" y="92" text-anchor="middle" font-family="serif" font-size="24" font-weight="700" fill="#F8FAFC">战争与和平</text>
+  <circle cx="140" cy="190" r="54" fill="none" stroke="#D4B26A" stroke-width="1.5" stroke-dasharray="5 4"/><polygon points="140,142 154,176 190,178 162,200 171,236 140,216 109,236 118,200 90,178 126,176" fill="#D4B26A" opacity="0.78"/>
+  <line x1="88" y1="318" x2="200" y2="318" stroke="#D4B26A" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="144" y="348" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="500" fill="#CBD5E1">列夫·托尔斯泰</text>
+</svg>
