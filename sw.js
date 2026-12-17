@@ -1,4 +1,4 @@
-const CACHE_NAME = 'quietread-v3';
+const CACHE_NAME = 'quietread-v4';
 const ASSETS = [
   './',
   './index.html',

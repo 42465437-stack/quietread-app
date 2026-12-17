@@ -164,9 +164,6 @@
 
   // ---------- Skeleton UI Lifecycle (matching hm-01.html) ----------
   function syncSkeletonUI() {
-    const dock = document.getElementById('skDock');
-    const lbl = document.getElementById('skDockLabel');
-    const holdBtn = document.getElementById('skHoldBtn');
     const statusEl = document.getElementById('loadingStatus');
     const skTargets = document.querySelectorAll('.skeleton');
 
@@ -182,16 +179,6 @@
 
     if (statusEl) {
       statusEl.textContent = skeletonBusy ? '正在加载 QuietRead 内容…' : '';
-    }
-    if (dock) {
-      const mode = skeletonHeld ? 'held' : skeletonBusy ? 'loading' : 'loaded';
-      dock.dataset.state = mode;
-      if (lbl) {
-        lbl.textContent = mode === 'held' ? '骨架屏固定' : mode === 'loading' ? '加载中…' : '加载完成';
-      }
-      if (holdBtn) {
-        holdBtn.setAttribute('aria-pressed', String(skeletonHeld));
-      }
     }
   }
 
@@ -1606,51 +1593,7 @@
     }
   });
 
-  // External Dock Controls (matching hm-01.html .sk-dock)
   const inIframe = window.self !== window.top;
-  const dockEl = document.getElementById('skDock');
-  const stageRoot = document.getElementById('stageRoot');
-  if (inIframe && dockEl) {
-    dockEl.style.display = 'none';
-    if (stageRoot) stageRoot.classList.remove('has-sk-dock');
-  }
-
-  const skReplayBtn = document.getElementById('skReplayBtn');
-  if (skReplayBtn) {
-    skReplayBtn.addEventListener('click', () => {
-      if (state.view !== 'home') {
-        state.view = 'home';
-        state.overlay = null;
-        render();
-      }
-      startSkeleton({ hold: false });
-    });
-  }
-
-  const skHoldBtn = document.getElementById('skHoldBtn');
-  if (skHoldBtn) {
-    skHoldBtn.addEventListener('click', () => {
-      if (state.view !== 'home') {
-        state.view = 'home';
-        state.overlay = null;
-        render();
-      }
-      if (skeletonHeld) finishSkeleton();
-      else startSkeleton({ hold: true });
-    });
-  }
-
-  const resetBtn = document.getElementById('resetDemoBtn');
-  if (resetBtn) {
-    resetBtn.addEventListener('click', () => {
-      localStorage.removeItem(STORAGE_KEY);
-      stopAutoScroll();
-      state = cloneInitialState();
-      saveState();
-      render();
-      showToast('已恢复默认演示数据');
-    });
-  }
 
   // Register PWA Service Worker
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {

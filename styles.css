@@ -50,11 +50,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   padding: 0;
 }
 
-.stage.has-sk-dock {
-  flex-direction: column;
-  gap: 14px;
-}
-
 .screen {
   position: relative;
   width: 375px;
@@ -70,13 +65,10 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     height: 100vh;
     height: 100dvh;
   }
-  .sk-dock {
-    display: none !important;
-  }
 }
 
 @media (min-width: 480px) {
-  .stage { padding: 14px 0; }
+  .stage { padding: 32px 0; }
   .screen {
     border-radius: 44px;
     box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
@@ -872,43 +864,3 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   }
   .skeleton.sk-revealed { animation: sk-reveal 240ms ease-out; }
 }
-
-/* ---------- External Floating Dock (hm-01.html .sk-dock) ---------- */
-.sk-dock {
-  display: inline-flex;
-  align-items: center;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
-  padding: 6px 8px 6px 14px;
-  border-radius: 999px;
-  background: rgba(30, 32, 40, 0.92);
-  border: 1px solid #323442;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
-  color: #e1e3ee;
-  font-size: 12px;
-  backdrop-filter: blur(10px);
-}
-.sk-dock-state { display: inline-flex; align-items: center; gap: 7px; color: var(--n500); font-weight: 500; padding-right: 4px; }
-.sk-dock-dot { width: 7px; height: 7px; border-radius: 50%; background: #6b6f8c; transition: background-color 0.2s, box-shadow 0.2s; }
-.sk-dock[data-state="loading"] .sk-dock-dot,
-.sk-dock[data-state="held"] .sk-dock-dot {
-  background: var(--brand);
-  box-shadow: 0 0 0 4px rgba(122, 162, 247, 0.22);
-}
-.sk-dock-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  height: 30px;
-  padding: 0 12px;
-  border-radius: 999px;
-  background: var(--n100);
-  color: var(--n900);
-  font-size: 12px;
-  font-weight: 500;
-  transition: background-color 0.15s, color 0.15s;
-}
-.sk-dock-btn:hover { background: var(--n200); }
-.sk-dock-btn[aria-pressed="true"] { background: var(--brand); color: var(--ink); font-weight: 600; }
-.sk-dock-btn svg { width: 13px; height: 13px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }

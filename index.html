@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div id="stageRoot" class="stage has-sk-dock">
+  <div id="stageRoot" class="stage">
     <main id="appShell" class="screen" role="application" aria-label="QuietRead 静读应用">
       <div id="brightnessFilter" class="brightness-filter">
         <p id="loadingStatus" class="loading-status" role="status"></p>
@@ -25,28 +25,6 @@
         <div class="homebar" aria-hidden="true"></div>
       </div>
     </main>
-
-    <div id="skDock" class="sk-dock" role="region" aria-label="Preview & Skeleton Controls" data-state="loading">
-      <span class="sk-dock-state">
-        <span class="sk-dock-dot" aria-hidden="true"></span>
-        <span id="skDockLabel" class="sk-dock-label">加载中…</span>
-      </span>
-      <button id="skReplayBtn" type="button" class="sk-dock-btn">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
-        重播骨架屏
-      </button>
-      <button id="skHoldBtn" type="button" class="sk-dock-btn" aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
-        固定骨架屏
-      </button>
-      <a href="./screens.html" class="sk-dock-btn">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-        全部页面
-      </a>
-      <button id="resetDemoBtn" type="button" class="sk-dock-btn">
-        重置数据
-      </button>
-    </div>
   </div>
 
   <script src="./data.js"></script>
